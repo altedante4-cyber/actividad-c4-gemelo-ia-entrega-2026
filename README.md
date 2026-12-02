@@ -1,6 +1,6 @@
 # Gemelo IA · Entrega UT3
 
-Sitio del proyecto: [abrir Gemelo IA](https://altedante4-cyber.github.io/actividad-c4-gemelo-ia-entrega-2026/gemelo-ia/).
+Sitio del proyecto: [abrir Gemelo IA](https://altedante4-cyber.github.io/actividad-c4-gemelo-ia-entrega-2026/).
 
 ## Archivos de la entrega
 
@@ -11,9 +11,10 @@ Sitio del proyecto: [abrir Gemelo IA](https://altedante4-cyber.github.io/activid
 - Tablero Kanban de esta entrega: [`entregaC5/kanban.md`](entregaC5/kanban.md)
 - Evidencias: [`evidencias/`](evidencias/)
 - Enlace de publicación registrado: [`evidencias/enlace-web.txt`](evidencias/enlace-web.txt)
+- Despliegue automático de Pages: [`.github/workflows/pages.yml`](.github/workflows/pages.yml)
 
 ## Pendiente de la entrega
 
-- Confirmar que GitHub Pages publica desde la raíz del repositorio y que el enlace del sitio queda operativo.
+- En la primera publicación, seleccionar **Settings → Pages → Source → GitHub Actions** para activar el despliegue. El enlace se actualizará al terminar el flujo.
 
 La web incluye estructura Grid, componentes Flexbox, tres hojas CSS, páginas enlazadas, imágenes con texto alternativo y `srcset`, audio en OGG y MP3, una transición y una animación CSS.
