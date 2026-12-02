@@ -1,0 +1,15 @@
+:root {
+  --verde-menta: #C5EBC3;
+  --verde-salvia: #B7C8B5;
+  --malva: #A790A5;
+  --malva-oscuro: #875C74;
+  --ciruela: #54414E;
+  --fondo: #FAF8F9;
+  --blanco: #FFFFFF;
+  --texto-claro: #F2EAEE;
+  --tipografia-titulos: "Fraunces", Georgia, serif;
+  --tipografia-texto: "Inter", Arial, sans-serif;
+}
+
+body { background: var(--fondo); color: var(--ciruela); font-family: var(--tipografia-texto); }
+h1, h2, h3 { color: var(--ciruela); font-family: var(--tipografia-titulos); }

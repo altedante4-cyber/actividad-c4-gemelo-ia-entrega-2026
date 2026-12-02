@@ -8,16 +8,18 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tema.css">
+  <link rel="stylesheet" href="css/estructura.css">
   <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
   <header class="cabecera-fija">
-    <a class="logo" href="#inicio" aria-label="Gemelo IA, inicio"><img src="assets/logo.svg" alt="Gemelo IA" width="180" height="51"></a>
-    <a class="boton boton-registro" href="#contacto"><strong>Registro</strong></a>
+    <a class="logo" href="index.html" aria-label="Gemelo IA, inicio"><img src="assets/logo.svg" alt="Gemelo IA" width="180" height="51"></a>
+    <a class="boton boton-registro" href="registro/index.html"><strong>Registro</strong></a>
     <nav class="navegacion-principal">
       <a class="enlace-menu enlace-activo" href="#inicio">Inicio</a>
-      <a class="enlace-menu" href="#como-funciona">Cómo funciona</a>
-      <a class="enlace-menu" href="#contacto">Contacto</a>
+      <a class="enlace-menu" href="como-funciona/index.html">Cómo funciona</a>
+      <a class="enlace-menu" href="contacto/index.html">Contacto</a>
     </nav>
   </header>
 
@@ -27,13 +29,13 @@
         <p class="etiqueta"><strong>Tu copia digital con criterio</strong></p>
         <h1>Un gemelo de IA que piensa como tú y te muestra por qué</h1>
         <p class="descripcion-portada">Organiza tu agenda, filtra lo importante y resume tu trabajo con tus criterios. Cada dato llega con su fuente para que lo verifiques en segundos.</p>
-        <a class="boton boton-principal" href="#como-funciona"><strong>Crear mi gemelo</strong></a>
+        <a class="boton boton-principal" href="registro/index.html"><strong>Crear mi gemelo</strong></a>
       </header>
       <figure class="imagen-portada">
-        <img src="assets/foto-hero.jpg" alt="Persona trabajando frente a un ordenador portátil" class="foto-hero">
+        <img src="assets/foto-hero.jpg" srcset="assets/foto-hero.jpg 1400w" sizes="(max-width: 780px) 90vw, 40vw" alt="Persona trabajando frente a un ordenador portátil" class="foto-hero" width="1400" height="933">
         <figcaption class="leyenda-figura">
           <span>Tu día, organizado con tus criterios</span>
-          <a href="https://unsplash.com/photos/person-working-on-a-laptop-at-a-desk-pPpUCaudT5Q">Foto: Gabriel Weyand / Unsplash</a>
+      <a href="https://unsplash.com/photos/person-working-on-a-laptop-at-a-desk-pPpUCaudT5Q">Foto: Gabriel Weyand / Unsplash</a>
         </figcaption>
       </figure>
     </section>
@@ -58,6 +60,25 @@
       </article>
     </section>
 
+    <section class="galeria">
+      <h2>Un día con más claridad</h2>
+      <div class="rejilla-imagenes">
+        <figure><img src="assets/recursos/foto-planificacion.jpg" srcset="assets/recursos/foto-planificacion.jpg 960w" sizes="(max-width: 780px) 90vw, 28vw" alt="Calendario de mesa junto a libros para planificar la semana" width="960" height="640"><figcaption>Planificación organizada · <a href="https://unsplash.com/photos/a-small-desk-calendar-sits-beside-a-stack-of-books-211NmLyOzYU">Yaqing Wei / Unsplash</a></figcaption></figure>
+        <figure><img src="assets/recursos/foto-trabajo-verde.jpg" srcset="assets/recursos/foto-trabajo-verde.jpg 960w" sizes="(max-width: 780px) 90vw, 28vw" alt="Persona trabajando con un portátil junto a plantas y una ventana" width="960" height="1199"><figcaption>Un espacio para concentrarse · <a href="https://unsplash.com/photos/person-works-on-laptop-near-large-window-with-plants-gkzP5awCZAQ">Oksana Demenko / Unsplash</a></figcaption></figure>
+        <figure><img src="assets/recursos/foto-productividad.jpg" srcset="assets/recursos/foto-productividad.jpg 960w" sizes="(max-width: 780px) 90vw, 28vw" alt="Ordenador portátil con una planta pequeña en el escritorio" width="960" height="640"><figcaption>Productividad con calma · <a href="https://unsplash.com/photos/laptop-displaying-a-profile-page-with-a-plant-CAAFsWZT9cY">Gabre Cameron / Unsplash</a></figcaption></figure>
+      </div>
+    </section>
+
+    <section class="galeria">
+      <h2>Señal de demostración</h2>
+      <p>Un aviso breve cuando tu gemelo termina una tarea.</p>
+      <audio controls>
+        <source src="assets/sonido-demo.ogg" type="audio/ogg">
+        <source src="assets/sonido-demo.mp3" type="audio/mpeg">
+        Tu navegador no puede reproducir este audio.
+      </audio>
+    </section>
+
     <section class="transparencia" id="transparencia">
       <header class="bloque-privacidad">
         <p class="etiqueta etiqueta-clara"><strong>Confianza verificable</strong></p>
@@ -71,17 +92,17 @@
         <p class="fuente"><span class="etiqueta-fuente">Fuente 1</span>Correo del profesor · 12 de noviembre</p>
         <p class="fuente"><span class="etiqueta-fuente">Fuente 2</span>Calendario · Entrega del máster</p>
         <p class="fuente"><span class="etiqueta-fuente">Fuente 3</span>Documento · Guía de la actividad</p>
-        <a class="enlace-fuente" href="#transparencia">Ver fragmento original</a>
+        <a class="enlace-fuente" href="privacidad/index.html">Ver política de privacidad</a>
       </aside>
     </section>
   </main>
 
   <footer class="pie-pagina" id="contacto">
-    <a class="logo logo-pie" href="#inicio" aria-label="Gemelo IA, inicio"><img src="assets/logo-claro.svg" alt="Gemelo IA" width="150" height="43"></a>
+    <a class="logo logo-pie" href="index.html" aria-label="Gemelo IA, inicio"><img src="assets/logo-claro.svg" alt="Gemelo IA" width="150" height="43"></a>
     <nav class="navegacion-pie">
-      <a href="#transparencia">Privacidad</a>
-      <a href="#transparencia">Aviso legal</a>
-      <a href="#contacto">Contacto</a>
+      <a href="privacidad/index.html">Privacidad</a>
+      <a href="aviso-legal/index.html">Aviso legal</a>
+      <a href="contacto/index.html">Contacto</a>
     </nav>
     <nav class="redes-sociales" aria-label="Redes sociales">
       <a href="https://www.instagram.com/" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="18" cy="6" r="1" class="punto"/></svg></a>
