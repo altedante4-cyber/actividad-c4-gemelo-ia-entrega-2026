@@ -41,4 +41,7 @@ a { color: inherit; }
 .estado-carga { color: var(--verde-salvia); font-size: 12px; }
 .cargando { width: 16px; height: 16px; border: 2px solid var(--verde-salvia); border-top-color: var(--malva); border-radius: 50%; animation: giro .8s linear infinite; }
 .aviso-pie { margin: 0; color: var(--verde-salvia); text-align: center; }
+.sello-validacion { grid-column: 1 / -1; margin: 0; text-align: center; }
+.sello-validacion a { display: inline-block; padding: 5px 10px; border: 1px solid var(--verde-salvia); color: var(--verde-menta); font-size: 12px; text-decoration: none; }
+.sello-validacion a:hover { background: var(--verde-menta); color: var(--ciruela); }
 @keyframes giro { to { transform: rotate(360deg); } }

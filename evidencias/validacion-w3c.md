@@ -1,5 +1,18 @@
 # Validación W3C
 
-Estado: pendiente.
+Fecha: 2 de diciembre de 2026
+Servicio: [Nu Html Checker del W3C](https://validator.w3.org/nu/)
+Versión informada: `26.11.28`
 
-Cuando la publicación de GitHub Pages esté actualizada, validar la página principal y cada página secundaria en el [validador HTML del W3C](https://validator.w3.org/). Guardar aquí la URL del resultado y una captura o informe que confirme que todas las páginas pasan. Añadir entonces el sello al pie de página.
+Se enviaron los seis documentos HTML como `text/html` al servicio. Los seis resultados devolvieron `"messages": []`.
+
+| Página | Resultado |
+|---|---|
+| `gemelo-ia/index.html` | Válida; cero mensajes |
+| `gemelo-ia/como-funciona/index.html` | Válida; cero mensajes |
+| `gemelo-ia/privacidad/index.html` | Válida; cero mensajes |
+| `gemelo-ia/aviso-legal/index.html` | Válida; cero mensajes |
+| `gemelo-ia/contacto/index.html` | Válida; cero mensajes |
+| `gemelo-ia/registro/index.html` | Válida; cero mensajes |
+
+El distintivo enlaza al servicio del W3C desde el pie de página. Se recomienda repetir la revisión tras cambios futuros.
