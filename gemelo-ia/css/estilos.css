@@ -44,4 +44,8 @@ a { color: inherit; }
 .sello-validacion { grid-column: 1 / -1; margin: 0; text-align: center; }
 .sello-validacion a { display: inline-block; padding: 5px 10px; border: 1px solid var(--verde-salvia); color: var(--verde-menta); font-size: 12px; text-decoration: none; }
 .sello-validacion a:hover { background: var(--verde-menta); color: var(--ciruela); }
+.formulario-contacto { max-width: 600px; margin: 0 auto 60px; }
+.formulario-contacto input, .formulario-contacto textarea { display: block; width: 100%; padding: 8px; font: inherit; }
+.formulario-contacto textarea { min-height: 100px; }
+#error-email { display: block; color: #A00020; }
 @keyframes giro { to { transform: rotate(360deg); } }
