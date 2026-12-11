@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
     paths:
-      - "gemelo-ia/**"
+      - "Entrega-UT3/gemelo-ia/**"
       - ".github/workflows/pages.yml"
   workflow_dispatch:
 
@@ -31,7 +31,7 @@ jobs:
       - name: Empaquetar sitio
         uses: actions/upload-pages-artifact@v4
         with:
-          path: gemelo-ia
+          path: Entrega-UT3/gemelo-ia
       - name: Publicar sitio
         id: deploy
         uses: actions/deploy-pages@v4
