@@ -32,6 +32,7 @@ jobs:
         uses: actions/upload-pages-artifact@v4
         with:
           path: Entrega-UT3/gemelo-ia
+          name: github-pages
       - name: Publicar sitio
         id: deploy
         uses: actions/deploy-pages@v4
