@@ -1,11 +1,13 @@
-# Kanban UT3
+# Kanban · Entrega UT3
 
 | Por hacer | En curso | Hecho |
 |---|---|---|
-|  |  | He separado los estilos en tres hojas CSS |
-|  |  | He enlazado las páginas secundarias |
-|  |  | He optimizado las imágenes y añadido `srcset` y créditos |
-|  |  | He añadido audio, una transición y una animación |
-|  |  | He actualizado el moodboard |
-|  |  | He validado las seis páginas con W3C y guardado la evidencia |
-|  |  | He publicado la web en GitHub Pages |
+| Añadir el enlace al tablero del curso, si se usa uno externo |  | Separar CSS en tema, estructura y componentes |
+|  |  | Crear páginas secundarias enlazadas y comprobar su navegación |
+|  |  | Optimizar imágenes, añadir `srcset` adaptable y créditos |
+|  |  | Añadir audio, transición y animación |
+|  |  | Actualizar el moodboard con las fotografías incorporadas |
+|  |  | Validar las seis páginas con W3C y guardar la evidencia |
+|  |  | Publicar la web en GitHub Pages y registrar sus enlaces |
+
+Este tablero local está actualizado con las tareas de la entrega.
