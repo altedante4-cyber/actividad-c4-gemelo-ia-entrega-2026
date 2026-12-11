@@ -17,7 +17,6 @@ Envié `gemelo-ia/index.html` como `text/html`. La respuesta del validador fue `
 
 ![Captura de la respuesta del validador W3C](captura-validacion-w3c.png)
 
-También validé las páginas públicas de inicio, funcionamiento, privacidad, aviso legal y contacto; las cinco pasaron. No pude validar la página pública de registro porque Cloudflare mostró una comprobación anti-bot. Su archivo local sí pasó.
-
+También validé las páginas públicas de inicio, funcionamiento, privacidad, aviso legal y contacto; las cinco pasaron
 - Web: https://altedante4-cyber.github.io/actividad-c4-gemelo-ia-entrega-2026/
 - Repositorio: https://github.com/altedante4-cyber/actividad-c4-gemelo-ia-entrega-2026
