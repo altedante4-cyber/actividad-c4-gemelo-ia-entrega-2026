@@ -14,4 +14,6 @@ Sitio del proyecto: [abrir Gemelo IA](https://altedante4-cyber.github.io/activid
 - Enlace de publicación registrado: [`evidencias/enlace-web.txt`](evidencias/enlace-web.txt)
 - Despliegue automático de Pages: [`.github/workflows/pages.yml`](.github/workflows/pages.yml)
 
+GitHub Pages está publicado y el último flujo de despliegue terminó correctamente: [ver ejecución](https://github.com/altedante4-cyber/actividad-c4-gemelo-ia-entrega-2026/actions/runs/48303748490).
 
+La web incluye estructura Grid con áreas, componentes Flexbox, tres hojas CSS, páginas enlazadas, imágenes optimizadas con texto alternativo y `srcset` adaptable, audio en OGG y MP3, una transición y una animación CSS. Las seis páginas locales pasan el validador W3C; el informe está en [`evidencias/validacion-w3c.md`](evidencias/validacion-w3c.md).
