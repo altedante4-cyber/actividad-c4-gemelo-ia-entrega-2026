@@ -41,8 +41,3 @@ En la galería, las imágenes apoyan tres ideas del contenido: planificación, c
 
 Las imágenes tienen texto alternativo y pies con créditos. Los créditos y las fuentes de los recursos están reunidos en [la página de créditos](gemelo-ia/creditos-imagenes.md). La portada ofrece variantes con `srcset` para adaptar la descarga al ancho de pantalla.
 
-## Cómo explicarlo en la exposición
-
-> «He elegido verdes suaves, malva y ciruela para que la propuesta de un asistente personal transmita calma y confianza. En la web, el verde menta destaca la portada y los pasos; la ciruela se usa en los textos y el pie; y el malva oscuro destaca los botones. Uso Fraunces en los títulos e Inter en el texto para separar visualmente las ideas principales de la lectura. Las fotografías conectan la propuesta con planificación, concentración y productividad.»
-
-Esta identidad visual está aplicada en las páginas actuales. La legibilidad se debe comprobar también en el uso real, especialmente en móvil y con distintos niveles de contraste.
