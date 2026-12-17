@@ -1,6 +1,5 @@
 # Kanban · Gemelo IA · UT3 y preparación UT6
 
-Este tablero reúne el trabajo completado del sitio y la preparación actual de la exposición. Las tarjetas pendientes son mejoras previstas; no representan funciones ya implementadas.
 
 | Por hacer | En curso | Hecho |
 |---|---|---|
