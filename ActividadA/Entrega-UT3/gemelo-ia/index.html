@@ -2,6 +2,7 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
+  <link rel="icon" href="data:,">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Gemelo IA: tu copia digital que organiza tu día, filtra lo importante y te muestra sus fuentes para que confíes sin rehacer el trabajo.">
   <title>Gemelo IA | Tu copia digital con criterio</title>
@@ -16,7 +17,7 @@
   <header class="cabecera-fija">
     <a class="logo" href="index.html" aria-label="Gemelo IA, inicio"><img src="assets/logo.svg" alt="Gemelo IA" width="180" height="51"></a>
     <a class="boton boton-registro" href="registro/index.html"><strong>Registro</strong></a>
-    <nav class="navegacion-principal">
+    <button class="boton-menu" type="button" aria-expanded="false" aria-controls="navegacion-principal"><span></span><span></span><span></span><span class="solo-lectura">Abrir menú</span></button><nav class="navegacion-principal" id="navegacion-principal">
       <a class="enlace-menu enlace-activo" href="#inicio">Inicio</a>
       <a class="enlace-menu" href="como-funciona/index.html">Cómo funciona</a>
       <a class="enlace-menu" href="contacto/index.html">Contacto</a>
@@ -113,5 +114,6 @@
     <p class="sello-validacion"><a href="https://validator.w3.org/nu/">HTML validado · W3C Nu</a></p>
     <p class="aviso-pie">© 2026 Gemelo IA</p>
   </footer>
+<script src="js/app.js" defer></script>
 </body>
 </html>

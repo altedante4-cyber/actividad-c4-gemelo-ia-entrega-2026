@@ -1,8 +1,7 @@
-# Entrega UT3 · Gemelo IA
+# Actividad A · Gemelo IA
 
-He organizado mi proyecto y sus materiales en [`Entrega-UT3/`](Entrega-UT3/).
-
+- [PDF de la entrega UT4](ActividadA/UT4-Gemelo-IA.pdf)
+- [Proyecto y documentación](ActividadA/Entrega-UT3/README.md)
+- [Instrucciones UT4](ActividadA/ut4_dise_o_de_interfaces_web_ejercicio_de_evaluaci_n.md)
 - [Web publicada](https://altedante4-cyber.github.io/actividad-c4-gemelo-ia-entrega-2026/)
-- [Archivos y documentación de la entrega](Entrega-UT3/README.md)
-- [Moodboard UT3](Entrega-UT3/moodboard.md) · [Kanban UT3](Entrega-UT3/kanban.md)
 - [Repositorio en GitHub](https://github.com/altedante4-cyber/actividad-c4-gemelo-ia-entrega-2026)
